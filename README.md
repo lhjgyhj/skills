@@ -1,6 +1,6 @@
 # 个人 Skill 仓库
 
-集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 6 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
+集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 7 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
 
 ## Skills 目录
 
@@ -12,6 +12,7 @@
 | `impeccable` | 个人目录现有，外部来源 | 前端设计与界面评估 Skill，保留本机版本的支持文件和原始内容。 | [SKILL.md](skills/impeccable/SKILL.md) |
 | `project-engineer` | 使用中 | 在审批下实施小步软件工程工作，维护项目资料与共享知识。 | [SKILL.md](skills/project-engineer/SKILL.md) |
 | `project-coach` | 旧版，归档保留 | 按项目报告进行编程实战带教，保留为可单独调用的历史版本。 | [SKILL.md](skills/project-coach/SKILL.md) |
+| `taskchain-workflow` | 使用中 | 设计和最小化修改讯飞星火智能体平台任务链，附带参考资料与离线工具。 | [SKILL.md](skills/taskchain-workflow/SKILL.md) |
 
 `project-engineer` 是 `project-coach` 仓库当前使用的入口。旧版带教 Skill 现在有独立目录，保留其原有方法和提示等级。两个 Skill 的目标和操作规则不同，选择一个调用即可。
 
@@ -47,7 +48,8 @@
     ├── impeccable/
     ├── math-prototype-notes/
     ├── project-coach/
-    └── project-engineer/
+    ├── project-engineer/
+    └── taskchain-workflow/
 ```
 
 ## 安装与同步
