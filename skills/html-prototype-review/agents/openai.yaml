@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 原型审核稿"
+  short_description: "把需求和参考原型整理成可操作的 HTML 审核稿"
+  default_prompt: "使用 $html-prototype-review 分析我的需求和参考原型，先制作 HTML 审核稿，等我确认后再进行正式开发。"

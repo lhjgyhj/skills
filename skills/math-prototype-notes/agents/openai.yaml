@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学母题知识库"
+  short_description: "按指定章节提炼易懂母题，同步维护方法、公式、无答案题库和含答案题库"
+  default_prompt: "请使用 $math-prototype-notes，根据我给出的题目、答案和指定进度，按章节更新四份母题知识库。"
