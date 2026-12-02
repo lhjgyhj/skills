@@ -1,6 +1,6 @@
 # 个人 Skill 仓库
 
-集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 7 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
+集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 9 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
 
 ## Skills 目录
 
@@ -13,6 +13,8 @@
 | `project-engineer` | 使用中 | 在审批下实施小步软件工程工作，维护项目资料与共享知识。 | [SKILL.md](skills/project-engineer/SKILL.md) |
 | `project-coach` | 旧版，归档保留 | 按项目报告进行编程实战带教，保留为可单独调用的历史版本。 | [SKILL.md](skills/project-coach/SKILL.md) |
 | `taskchain-workflow` | 使用中 | 设计和最小化修改讯飞星火智能体平台任务链，附带参考资料与离线工具。 | [SKILL.md](skills/taskchain-workflow/SKILL.md) |
+| `anti-over-defensive-coding` | 使用中 | 在真实边界校验，显性处理失败，控制代码改动范围与测试强度。 | [SKILL.md](skills/anti-over-defensive-coding/SKILL.md) |
+| `minimalist-design-output` | 使用中 | 为前端页面提供极简设计规范和完整交付要求。 | [SKILL.md](skills/minimalist-design-output/SKILL.md) |
 
 `project-engineer` 是 `project-coach` 仓库当前使用的入口。旧版带教 Skill 现在有独立目录，保留其原有方法和提示等级。两个 Skill 的目标和操作规则不同，选择一个调用即可。
 
@@ -43,10 +45,12 @@
 ├── README.md
 ├── knowledge/                 # project-engineer 与 project-coach 共用
 └── skills/
+    ├── anti-over-defensive-coding/
     ├── design-taste-frontend/
     ├── html-prototype-review/
     ├── impeccable/
     ├── math-prototype-notes/
+    ├── minimalist-design-output/
     ├── project-coach/
     ├── project-engineer/
     └── taskchain-workflow/
