@@ -1,6 +1,6 @@
 # 个人 Skill 仓库
 
-集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 9 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
+集中维护 Codex Skills、每个 Skill 的支持文件，以及项目间共用的代码知识库。当前收录 10 个独立 Skill。后续新增 Skill 时，在 `skills/` 下增加自己的目录，并把目录登记到本文件。
 
 ## Skills 目录
 
@@ -13,6 +13,7 @@
 | `project-engineer` | 使用中 | 在审批下实施小步软件工程工作，维护项目资料与共享知识。 | [SKILL.md](skills/project-engineer/SKILL.md) |
 | `project-coach` | 旧版，归档保留 | 按项目报告进行编程实战带教，保留为可单独调用的历史版本。 | [SKILL.md](skills/project-coach/SKILL.md) |
 | `taskchain-workflow` | 使用中 | 设计和最小化修改讯飞星火智能体平台任务链，附带参考资料与离线工具。 | [SKILL.md](skills/taskchain-workflow/SKILL.md) |
+| `task-workspace-sop` | 待部署 | 管理文件任务的对话隔离工作区、简洁记录与跨项目通用 SOP。 | [SKILL.md](skills/task-workspace-sop/SKILL.md) |
 | `anti-over-defensive-coding` | 使用中 | 在真实边界校验，显性处理失败，控制代码改动范围与测试强度。 | [SKILL.md](skills/anti-over-defensive-coding/SKILL.md) |
 | `minimalist-design-output` | 使用中 | 为前端页面提供极简设计规范和完整交付要求。 | [SKILL.md](skills/minimalist-design-output/SKILL.md) |
 
@@ -53,7 +54,8 @@
     ├── minimalist-design-output/
     ├── project-coach/
     ├── project-engineer/
-    └── taskchain-workflow/
+    ├── taskchain-workflow/
+    └── task-workspace-sop/
 ```
 
 ## 安装与同步
@@ -61,3 +63,5 @@
 本仓库是 Skills 的集中管理和版本历史来源。安装单个 Skill 时，将对应的 `skills/<skill-name>/` 目录放入宿主平台支持的 Skills 目录，并保留它所需的支持文件。`project-engineer` 和 `project-coach` 还依赖仓库根目录的共享 `knowledge/`，应从本仓库完整检出后使用，不能只复制 Skill 子目录。
 
 在同一检出目录中更新后，通过 Git 提交和推送同步。添加或修改 Skill 时，更新本 README 的目录信息。
+
+跨电脑安装并全局启用 task-workspace-sop 时，按 [全局安装提示](skills/task-workspace-sop/INSTALL_GLOBAL_PROMPT.md) 让目标电脑上的 AI 使用其 Harness 支持的全局配置方式。
