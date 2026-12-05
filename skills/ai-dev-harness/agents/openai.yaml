@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 开发约束 Harness"
+  short_description: "按改动大小分级约束 AI 编码，附差异检查与全仓体检工具"
+  default_prompt: "使用 $ai-dev-harness 在本项目落地开发约束：先跑 install 脚本接入，再按 tier 判定本次改动级别并执行对应动作。"
